@@ -34,6 +34,10 @@ The demo works in memory. A user-supplied plan is read locally. The package has 
 
 Demo edition. This edition covers timing and chapter logic. Media ingestion, assets, render jobs, AI narration, operator profiles and publishing integrations belong to the larger studio. Invalid-plan validation output from the original logic can be in Turkish.
 
+## Editable project export
+
+Run `python3 -m kurgu_timeline.fcpxml /path/to/local-project --title "My edit"` and redirect stdout to a local file. The project folder supplies its own `timeline.json`, `meta.json` and referenced media. The original exporter writes source-relative timing as FCPXML 1.10, including audio lanes, transform scales and retiming notes. File URLs in the XML refer to your local media. Portability into a particular editor depends on its import support. The tests parse XML structure.
+
 ## Tests
 
 Run `python3 -m unittest discover -s tests -v`.
