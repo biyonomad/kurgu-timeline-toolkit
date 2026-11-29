@@ -1,0 +1,13 @@
+{
+  "total": 42,
+  "intervals": [
+    {"src_s": 4, "src_e": 18, "out_s": 0, "out_e": 14, "item": 0},
+    {"src_s": 25, "src_e": 53, "out_s": 14, "out_e": 28, "speed": 2, "item": 1},
+    {"src_s": 59, "src_e": 73, "out_s": 28, "out_e": 42, "item": 2}
+  ],
+  "chapters": [
+    {"title": "Overview", "start": 0},
+    {"title": "Edited segment", "at_item": 1},
+    {"title": "Closing", "src_time": 59}
+  ]
+}
